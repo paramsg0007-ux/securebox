@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data (generated while running, never commit)
+logs/*
+!logs/.gitkeep
+blocklist.txt
+
+# Secrets
+.env
+*.key
+*.pem
